@@ -9,7 +9,7 @@ like a debt collector: every snooze is a loan, and it collects interest.
 import os
 
 TEXT = (
-    "It's 5 A.M. I don't make the rules, I just scream them -- "
+    "It's 5 A.M. I don't make the rules, I just scream them: "
     "snooze is a loan, and I'm the interest."
 )
 LIMIT = 140
